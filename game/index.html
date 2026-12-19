@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solmere Skies — ring-running over one golden valley</title>
+<meta name="description" content="A complete offline flight game: take off from runway 36, thread glowing rings over the vale of Solmere against the clock, and grease the landing home. Chase and cockpit views, three courses, wind, stall and graded landings.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #1c2a44; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback {
+    position: fixed; inset: 0; display: none; place-items: center;
+    color: #f5f2e6; font: 600 17px system-ui, sans-serif; text-align: center; padding: 24px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Solmere Skies flight game canvas"></canvas>
+<div id="fallback">Solmere Skies needs JavaScript and canvas to fly.<br>Please open it in a desktop browser with JavaScript enabled.</div>
+<noscript><style>#fallback { display: grid; }</style></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
